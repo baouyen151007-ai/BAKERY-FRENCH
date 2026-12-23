@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/chitietsp.css">
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,600&display=swap"
+        rel="stylesheet">
+
+    <title>BAKERY FRENCH - CHI TIẾT SẢN PHẨM</title>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav class="menu-con">
+
+            <div class="header-top">
+
+                <div class="logo">
+                    <h2>BAKERY FRENCH</h2>
+                    <span>CAKE & BAKERY STORY</span>
+                </div>
+
+                <div class="search">
+                    <input type="text" placeholder="Bạn muốn mua gì...">
+                    <button>
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                </div>
+
+                <div class="hotline-giohang">
+
+                    <div class="hotline">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>0383197033</span>
+                    </div>
+
+                    <a href="sanpham.html#bf-cart" class="gio-hang">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span>Giỏ hàng</span>
+                        <span id="so-luong-menu">0</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <ul class="menu-ds">
+                <li><a href="index.html">TRANG CHỦ</a></li>
+                <li><a href="lienhe.html">LIÊN HỆ</a></li>
+                <li><a href="#">TIN TỨC</a></li>
+
+                <li class="menu-cuonxuong">
+                    <a href="sanpham.html">SẢN PHẨM
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </a>
+
+                    <ul class="xo-ra">
+                        <li><a href="sanpham.html">Tất cả sản phẩm</a></li>
+                        <li><a href="sanpham.html">Bánh gato trái cây tươi</a></li>
+                        <li><a href="sanpham.html">Bánh bông lan trứng muối</a></li>
+                        <li><a href="sanpham.html">Bánh Bento Cake</a></li>
+                        <li><a href="sanpham.html">Bánh Mousse</a></li>
+                    </ul>
+                </li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- ĐƯỜNG DẪN -->
+    <div class="ct-breadcrumb">
+        <a href="index.html">Trang chủ</a>
+        <i class="fa-solid fa-chevron-right"></i>
+        <a href="sanpham.html">Sản phẩm</a>
+        <i class="fa-solid fa-chevron-right"></i>
+        <span id="ct-breadcrumb-name">Chi tiết sản phẩm</span>
+    </div>
+
+
+    <!-- CHI TIẾT SẢN PHẨM -->
+    <main class="ct-container">
+
+        <section class="ct-product">
+
+            <!-- GALLERY -->
+            <div class="ct-gallery">
+
+                <div class="ct-main-image">
+                    <img id="ct-main-img" src="" alt="Ảnh sản phẩm">
+                    <span class="ct-image-label">BAKERY FRENCH</span>
+                </div>
+
+                <div class="ct-thumbnails" id="ct-thumbnails"></div>
+
+            </div>
+
+
+            <!-- THÔNG TIN -->
+            <div class="ct-information">
+
+                <span class="ct-eyebrow">BAKERY FRENCH COLLECTION</span>
+
+                <h1 id="ct-name">Đang tải sản phẩm...</h1>
+
+                <div class="ct-rating">
+                    <span class="ct-stars">★★★★★</span>
+                    <span id="ct-rating-text">Chưa có đánh giá</span>
+                </div>
+
+                <div class="ct-divider"></div>
+
+                <p class="ct-price" id="ct-price">0đ</p>
+
+                <p class="ct-description" id="ct-description"></p>
+
+                <div class="ct-meta">
+                    <p><strong>Danh mục:</strong> <span id="ct-category"></span></p>
+                    <p><strong>Mã sản phẩm:</strong> BF-<span id="ct-id"></span></p>
+                    <p><strong>Thương hiệu:</strong> BAKERY FRENCH</p>
+                </div>
+
+                <div class="ct-divider"></div>
+
+                <!-- CHỌN SIZE -->
+                <div class="ct-option">
+
+                    <h3>KÍCH THƯỚC BÁNH</h3>
+
+                    <div class="ct-size-list">
+
+                        <button class="ct-size active" data-size="16" data-extra="0">
+                            16 CM
+                        </button>
+
+                        <button class="ct-size" data-size="20" data-extra="100000">
+                            20 CM
+                        </button>
+
+                        <button class="ct-size" data-size="24" data-extra="200000">
+                            24 CM
+                        </button>
+
+                    </div>
+
+                    <p class="ct-size-note">
+                        Kích thước lớn hơn phù hợp với nhiều người thưởng thức hơn.
+                    </p>
+
+                </div>
+
+                <!-- SỐ LƯỢNG -->
+                <div class="ct-quantity">
+
+                    <h3>SỐ LƯỢNG</h3>
+
+                    <div class="ct-quantity-control">
+                        <button type="button" id="ct-minus">−</button>
+                        <input type="number" id="ct-quantity" value="1" min="1" max="99">
+                        <button type="button" id="ct-plus">+</button>
+                    </div>
+
+                </div>
+
+                <!-- NÚT MUA -->
+                <div class="ct-buttons">
+
+                    <button type="button" id="ct-add-cart" class="ct-add-cart">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        THÊM VÀO GIỎ HÀNG
+                    </button>
+
+                    <a href="sanpham.html" class="ct-back">
+                        TIẾP TỤC MUA SẮM
+                    </a>
+
+                </div>
+
+                <div class="ct-service">
+
+                    <div>
+                        <i class="fa-solid fa-truck-fast"></i>
+                        <span>Hỗ trợ giao hàng</span>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-heart"></i>
+                        <span>Chất lượng tận tâm</span>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-cake-candles"></i>
+                        <span>Bánh tươi mỗi ngày</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MÔ TẢ -->
+        <section class="ct-description-section">
+
+            <div class="ct-section-heading">
+                <span>DISCOVER OUR CAKE</span>
+                <h2>THÔNG TIN SẢN PHẨM</h2>
+                <div class="ct-line"></div>
+            </div>
+
+            <p id="ct-long-description"></p>
+
+        </section>
+
+
+        <!-- SẢN PHẨM LIÊN QUAN -->
+        <section class="ct-related">
+
+            <div class="ct-section-heading">
+                <span>YOU MAY ALSO LIKE</span>
+                <h2>SẢN PHẨM LIÊN QUAN</h2>
+                <div class="ct-line"></div>
+            </div>
+
+            <div class="ct-related-grid" id="ct-related-grid"></div>
+
+        </section>
+
+
+        <!-- ĐÁNH GIÁ -->
+        <section class="ct-reviews">
+
+            <div class="ct-section-heading">
+                <span>CUSTOMER EXPERIENCE</span>
+                <h2>ĐÁNH GIÁ SẢN PHẨM</h2>
+                <div class="ct-line"></div>
+            </div>
+
+            <div class="ct-review-summary">
+
+                <div class="ct-review-average">
+                    <strong id="ct-average">0.0</strong>
+                    <span class="ct-stars">★★★★★</span>
+                    <p id="ct-total-reviews">0 đánh giá</p>
+                </div>
+
+                <div class="ct-review-list" id="ct-review-list"></div>
+
+            </div>
+
+
+            <!-- FORM ĐÁNH GIÁ -->
+            <div class="ct-review-form">
+
+                <h3>CHIA SẺ CẢM NHẬN CỦA BẠN</h3>
+
+                <form id="ct-review-form">
+
+                    <label for="ct-review-name">Họ và tên</label>
+                    <input type="text" id="ct-review-name" placeholder="Nhập tên của bạn" required>
+
+                    <label>Đánh giá của bạn</label>
+
+                    <div class="ct-star-select" id="ct-star-select">
+                        <button type="button" data-star="1">★</button>
+                        <button type="button" data-star="2">★</button>
+                        <button type="button" data-star="3">★</button>
+                        <button type="button" data-star="4">★</button>
+                        <button type="button" data-star="5">★</button>
+                    </div>
+
+                    <label for="ct-review-content">Nhận xét</label>
+                    <textarea id="ct-review-content" placeholder="Chia sẻ cảm nhận về chiếc bánh..." rows="4"
+                        required></textarea>
+
+                    <button type="submit" class="ct-review-submit">
+                        GỬI ĐÁNH GIÁ
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- THÔNG BÁO -->
+    <div class="bf-toast" id="bf-toast"></div>
+
+
+    <!-- FOOTER -->
+    <footer class="bakery-footer">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="footer-logo">
+                    BAKERY <span>FRENCH</span>
+                </a>
+
+                <p class="footer-slogan">CAKE & BAKERY STORY</p>
+
+                <div class="footer-line"></div>
+
+                <p class="footer-description">
+                    BAKERY FRENCH – nơi những chiếc bánh tinh tế
+                    được tạo nên từ niềm đam mê và sự ngọt ngào.
+                    Cùng chúng tôi lưu giữ những khoảnh khắc đẹp
+                    qua từng chiếc bánh.
+                </p>
+
+                <div class="footer-social">
+
+                    <a href="#" class="social-icon" aria-label="TikTok">
+                        <i class="fa-brands fa-tiktok"></i>
+                    </a>
+
+                    <a href="#" class="social-icon" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" class="social-icon" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="footer-column">
+                <h3>KHÁM PHÁ</h3>
+                <ul>
+                    <li><a href="index.html">Trang chủ</a></li>
+                    <li><a href="sanpham.html">Danh mục bánh</a></li>
+                    <li><a href="lienhe.html">Liên hệ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column footer-contact">
+                <h3>THÔNG TIN LIÊN HỆ</h3>
+
+                <div class="footer-contact-item">
+                    <span class="contact-symbol">☎</span>
+                    <div>
+                        <small>HOTLINE</small>
+                        <a href="tel:0383197033">0383 197 033</a>
+                    </div>
+                </div>
+
+                <div class="footer-contact-item">
+                    <span class="contact-symbol">✉</span>
+                    <div>
+                        <small>EMAIL</small>
+                        <a href="mailto:bakeryfrenchstore@gmail.com">
+                            bakeryfrenchstore@gmail.com
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 BAKERY FRENCH. ALL RIGHTS RESERVED.</p>
+        </div>
+
+    </footer>
+
+
+    <button id="backToTop" class="back-to-top" aria-label="Cuộn lên đầu trang">
+        <svg viewBox="0 0 24 24">
+            <path d="M12 19V5M5 12l7-7 7 7" />
+        </svg>
+    </button>
+
+
+    <script src="js/index.js"></script>
+    <script src="js/sanpham.js"></script>
+    <script src="js/giohang.js"></script>
+    <script src="js/chitietsp.js"></script>
+
+    <script>
+        const backToTop = document.getElementById("backToTop");
+
+        window.addEventListener("scroll", function () {
+            backToTop.classList.toggle("show", window.scrollY > 400);
+        });
+
+        backToTop.addEventListener("click", function () {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+    </script>
+</body>
+
+</html>
